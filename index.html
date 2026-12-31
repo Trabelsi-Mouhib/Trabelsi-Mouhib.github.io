@@ -270,7 +270,7 @@
   <span class="text-rouge">"education"</span>: "Télécom SudParis &amp; SUP'COM",
   <span class="text-rouge">"experience"</span>: "Tunisie Telecom (Core, Energie &amp; Sec)",
   <span class="text-rouge">"domains"</span>: ["Cybersecurity", "AI/ML", "Networks"],
-  <span class="text-rouge">"certs"</span>: ["CCNA 1-3", "2x NVIDIA", "7x MATLAB"],
+  <span class="text-rouge">"certs"</span>: ["CCNA 1-3", "TryHackMe: AI Security Learning Path", "2x NVIDIA", "7x MATLAB"],
   <span class="text-rouge">"awards"</span>: [
     "Best Project Communication Award (PACT)",
     "2nd Place — Challenge d'Entreprendre"
@@ -389,7 +389,7 @@
             <div class="border-l-2 border-bleu pl-4">
                 <p class="font-mono text-xs uppercase tracking-widest text-bleu font-semibold mb-1">03 // Portfolio</p>
                 <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">Featured Cybersecurity, Network &amp; AI Projects</h2>
-                <p class="text-slate-400 text-sm sm:text-base mt-1">AI cyber defense, intelligent network simulation, wireless threat detection, SOAR automation, and full-stack systems.</p>
+                <p class="text-slate-400 text-sm sm:text-base mt-1">AI cyber defense, autonomous multi-agent SOC &amp; ITSM platforms, intelligent network simulation, wireless threat detection, and full-stack systems.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7">
@@ -424,14 +424,105 @@
                     </div>
                 </article>
 
-                <!-- 2. AI Network Digital Twin (No benchmark metrics table) -->
+                <!-- 2. Automated SOAR-Based Incident Response -->
+                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2.5 py-1 bg-rouge/15 border border-rouge/30 text-red-300 text-xs font-mono font-semibold rounded-md">SOAR &amp; Incident Response</span>
+                            <i data-lucide="shield-alert" class="w-5 h-5 text-rouge shrink-0"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white font-display">Automated SOAR-Based Incident Response</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Professional-grade SOAR pipeline detecting, enriching, and automatically mitigating SSH brute-force attacks in real time.
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
+                            <li>SIEM Ingestion: Custom Wazuh daemon (<code class="text-red-300">custom-n8n.py</code>) forwarding severity ≥5 alerts via webhooks.</li>
+                            <li>Threat Intel Enrichment: AbuseIPDB API querying for IP confidence scores.</li>
+                            <li>Idempotent Remediation: Automated SSH <code class="text-red-300">iptables</code> rule enforcement on Linux agents.</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Wazuh SIEM</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">n8n SOAR</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">AbuseIPDB</span>
+                        </div>
+                        <a href="https://github.com/Trabelsi-Mouhib/automated-incident-response-soar" target="_blank" rel="noopener noreferrer" class="text-rouge hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
+                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 3. OpsPilot AI — Multi-Agent Enterprise ITSM Platform -->
+                <article class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2.5 py-1 bg-bleu/15 border border-bleu/30 text-blue-300 text-xs font-mono font-semibold rounded-md">Multi-Agent AI &amp; ITSM</span>
+                            <i data-lucide="workflow" class="w-5 h-5 text-bleu shrink-0"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white font-display">OpsPilot AI — Multi-Agent Enterprise ITSM Platform</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Local-first multi-agent IT Service Management platform automating Ticket Triage, Change Management (RFC), and Incident Analytics using LangGraph and a local <code class="text-blue-300">qwen2.5:7b</code> LLM (zero cloud API cost).
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
+                            <li><strong class="text-white">3-Agent RAG Triage:</strong> Classifier → Knowledge RAG → Synthesizer pipeline backed by ChromaDB for grounded SLA policy routing.</li>
+                            <li><strong class="text-white">HITL Governance:</strong> LangGraph MemorySaver checkpointing pausing high-risk Change RFC workflows (CMDB, testing &amp; rollback plans) for CAB approval.</li>
+                            <li><strong class="text-white">Deterministic Analytics:</strong> Pandas analytics over 24,918 IT incidents exposed via FastAPI and an MCP Python SDK server, eliminating LLM hallucinations.</li>
+                            <li><strong class="text-white">Real-Time UI:</strong> Interactive React + Vite dashboard for triage, RFC approval gates, and KPI visualization.</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">LangGraph</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Ollama</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">FastAPI</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">ChromaDB</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">MCP</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">React</span>
+                        </div>
+                        <a href="https://github.com/Trabelsi-Mouhib/opspilot-ai-multi-agent-itsm" target="_blank" rel="noopener noreferrer" class="text-bleu hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
+                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 4. RAG Prompt Injection & LLM Security Sandbox -->
+                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2.5 py-1 bg-rouge/15 border border-rouge/30 text-red-300 text-xs font-mono font-semibold rounded-md">AI Security / Red &amp; Blue Team</span>
+                            <i data-lucide="bot" class="w-5 h-5 text-rouge shrink-0"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white font-display">RAG Prompt Injection &amp; LLM Security Sandbox</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Containerized PoC evaluating and defending against indirect prompt injection vulnerabilities targeting RAG-enabled LLM agent architectures.
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
+                            <li>OWASP LLM Alignment: Mitigation of LLM01, LLM02, LLM07, and LLM08 risk vectors.</li>
+                            <li>4-Layer Defense: Input regex sanitization, context isolation, output DLP, and NDJSON logs.</li>
+                            <li>Stack: Python 3.11, LangChain, ChromaDB, Ollama (llama3.2:1b), Docker Compose.</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">LangChain</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">ChromaDB</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Docker</span>
+                        </div>
+                        <a href="https://github.com/Trabelsi-Mouhib/rag-prompt-injection-sandbox" target="_blank" rel="noopener noreferrer" class="text-rouge hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
+                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 5. AI Network Digital Twin — Predictive Simulation & Self-Healing Engine -->
                 <article class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
                     <div class="space-y-4">
                         <div class="flex justify-between items-start gap-2">
                             <span class="px-2.5 py-1 bg-bleu/15 border border-bleu/30 text-blue-300 text-xs font-mono font-semibold rounded-md">AI &amp; Network Engineering</span>
                             <i data-lucide="network" class="w-5 h-5 text-bleu shrink-0"></i>
                         </div>
-                        <h3 class="text-xl font-bold text-white font-display">AI Network Digital Twin — Predictive Simulation, Deep Graph AI &amp; Self-Healing Engine</h3>
+                        <h3 class="text-xl font-bold text-white font-display">AI Network Digital Twin — Predictive Simulation &amp; Self-Healing Engine</h3>
                         <p class="text-slate-300 text-sm leading-relaxed">
                             AI-powered Network Digital Twin that simulates network infrastructures, predicts performance degradation, detects anomalies, and evaluates automated recovery strategies using machine learning and graph neural networks.
                         </p>
@@ -459,7 +550,69 @@
                     </div>
                 </article>
 
-                <!-- 3. Wi-Fi Threat Detection & Analysis Platform (No F1 metrics block) -->
+                <!-- 6. Enterprise Agentic SOC Platform -->
+                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2.5 py-1 bg-rouge/15 border border-rouge/30 text-red-300 text-xs font-mono font-semibold rounded-md">Agentic SOC &amp; Zero-Trust AI</span>
+                            <i data-lucide="shield-check" class="w-5 h-5 text-rouge shrink-0"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white font-display">Enterprise Agentic SOC Platform</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Autonomous multi-agent Security Operations Center (SOC) platform automating end-to-end incident investigation across telemetry logs, firewall rules, security policies (SOPs), and remediation.
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
+                            <li><strong class="text-white">Dynamic Orchestrator &amp; Gatekeeper:</strong> Multi-step reasoning loop paired with a semantic triage gatekeeper blocking non-security prompts and adversarial inputs.</li>
+                            <li><strong class="text-white">Zero-Trust MCP Guardrails:</strong> Per-agent RBAC allowlists, Pydantic schema validation, prompt-injection sanitization, and immutable audit trail.</li>
+                            <li><strong class="text-white">HITL Governance:</strong> Requires Security Officer approval before critical actions (e.g., server isolation).</li>
+                            <li><strong class="text-white">Deployment &amp; UI:</strong> Containerized with Docker Compose and monitored via a real-time React dashboard.</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">FastAPI</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">React / Vite</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Groq LLM</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">MCP</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Pydantic</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Docker</span>
+                        </div>
+                        <a href="https://github.com/Trabelsi-Mouhib/enterprise-agentic-soc-platform" target="_blank" rel="noopener noreferrer" class="text-rouge hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
+                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 7. Automated DevSecOps CI/CD Security Pipeline -->
+                <article class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start gap-2">
+                            <span class="px-2.5 py-1 bg-bleu/15 border border-bleu/30 text-blue-300 text-xs font-mono font-semibold rounded-md">DevSecOps &amp; Supply Chain</span>
+                            <i data-lucide="git-pull-request" class="w-5 h-5 text-bleu shrink-0"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white font-display">Automated DevSecOps CI/CD Security Pipeline</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Containerized Flask API pipeline enforcing automated shift-left security scanning across 5 distinct security layers prior to production deployment.
+                        </p>
+                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
+                            <li>Multi-Layer Scanning: TruffleHog, Semgrep (SAST), Snyk (SCA), Trivy, OWASP ZAP (DAST).</li>
+                            <li>Pipeline Governance: Automated PR blocking via GitHub Rulesets on vulnerable branches.</li>
+                            <li>Continuous Delivery: Signed Docker images automatically pushed to GHCR.</li>
+                        </ul>
+                    </div>
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">GitHub Actions</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Docker</span>
+                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Semgrep</span>
+                        </div>
+                        <a href="https://github.com/Trabelsi-Mouhib/automated-security-cicd" target="_blank" rel="noopener noreferrer" class="text-bleu hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
+                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- 8. Wi-Fi Threat Detection & Analysis Platform -->
                 <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
                     <div class="space-y-4">
                         <div class="flex justify-between items-start gap-2">
@@ -492,94 +645,7 @@
                     </div>
                 </article>
 
-                <!-- 4. DevSecOps Factory -->
-                <article class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
-                    <div class="space-y-4">
-                        <div class="flex justify-between items-start gap-2">
-                            <span class="px-2.5 py-1 bg-bleu/15 border border-bleu/30 text-blue-300 text-xs font-mono font-semibold rounded-md">DevSecOps &amp; Supply Chain</span>
-                            <i data-lucide="git-pull-request" class="w-5 h-5 text-bleu shrink-0"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white font-display">Automated DevSecOps CI/CD Software Factory</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            Containerized Flask API pipeline enforcing automated shift-left security scanning across 5 distinct security layers prior to production deployment.
-                        </p>
-                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
-                            <li>Multi-Layer Scanning: TruffleHog, Semgrep (SAST), Snyk (SCA), Trivy, OWASP ZAP (DAST).</li>
-                            <li>Pipeline Governance: Automated PR blocking via GitHub Rulesets on vulnerable branches.</li>
-                            <li>Continuous Delivery: Signed Docker images automatically pushed to GHCR.</li>
-                        </ul>
-                    </div>
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">GitHub Actions</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Docker</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Semgrep</span>
-                        </div>
-                        <a href="https://github.com/Trabelsi-Mouhib/automated-security-cicd" target="_blank" rel="noopener noreferrer" class="text-bleu hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
-                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 5. SOAR Platform -->
-                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
-                    <div class="space-y-4">
-                        <div class="flex justify-between items-start gap-2">
-                            <span class="px-2.5 py-1 bg-rouge/15 border border-rouge/30 text-red-300 text-xs font-mono font-semibold rounded-md">SOAR &amp; Incident Response</span>
-                            <i data-lucide="shield-alert" class="w-5 h-5 text-rouge shrink-0"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white font-display">Automated Incident Response &amp; SOAR Platform</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            Professional-grade SOAR pipeline detecting, enriching, and automatically mitigating SSH brute-force attacks in real time.
-                        </p>
-                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
-                            <li>SIEM Ingestion: Custom Wazuh daemon (<code class="text-red-300">custom-n8n.py</code>) forwarding severity ≥5 alerts via webhooks.</li>
-                            <li>Threat Intel Enrichment: AbuseIPDB API querying for IP confidence scores.</li>
-                            <li>Idempotent Remediation: Automated SSH <code class="text-red-300">iptables</code> rule enforcement on Linux agents.</li>
-                        </ul>
-                    </div>
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Wazuh SIEM</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">n8n SOAR</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">AbuseIPDB</span>
-                        </div>
-                        <a href="https://github.com/Trabelsi-Mouhib/automated-incident-response-soar" target="_blank" rel="noopener noreferrer" class="text-rouge hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
-                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 6. RAG Prompt Injection Sandbox -->
-                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
-                    <div class="space-y-4">
-                        <div class="flex justify-between items-start gap-2">
-                            <span class="px-2.5 py-1 bg-rouge/15 border border-rouge/30 text-red-300 text-xs font-mono font-semibold rounded-md">AI Security / Red &amp; Blue Team</span>
-                            <i data-lucide="bot" class="w-5 h-5 text-rouge shrink-0"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-white font-display">RAG Indirect Prompt Injection Sandbox</h3>
-                        <p class="text-slate-300 text-sm leading-relaxed">
-                            Containerized PoC evaluating and defending against indirect prompt injection vulnerabilities targeting RAG-enabled LLM agent architectures.
-                        </p>
-                        <ul class="text-xs text-slate-300 space-y-1.5 font-mono list-disc list-inside">
-                            <li>OWASP LLM Alignment: Mitigation of LLM01, LLM02, LLM07, and LLM08 risk vectors.</li>
-                            <li>4-Layer Defense: Input regex sanitization, context isolation, output DLP, and NDJSON logs.</li>
-                            <li>Stack: Python 3.11, LangChain, ChromaDB, Ollama (llama3.2:1b), Docker Compose.</li>
-                        </ul>
-                    </div>
-                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-2">
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-300">
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">LangChain</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">ChromaDB</span>
-                            <span class="bg-noir/70 px-2 py-0.5 rounded border border-white/10">Docker</span>
-                        </div>
-                        <a href="https://github.com/Trabelsi-Mouhib/rag-prompt-injection-sandbox" target="_blank" rel="noopener noreferrer" class="text-rouge hover:text-white font-mono text-xs font-bold flex items-center space-x-1 shrink-0 transition-colors">
-                            <span>Repo</span><i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- 7. GoCode Web -->
+                <!-- 9. GoCode Web -->
                 <article class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
                     <div class="space-y-4">
                         <div class="flex justify-between items-start gap-2">
@@ -608,8 +674,8 @@
                     </div>
                 </article>
 
-                <!-- 8. GoCodeMobile -->
-                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5">
+                <!-- 10. GoCodeMobile -->
+                <article class="glass-card hover-rouge rounded-2xl p-6 sm:p-7 flex flex-col justify-between space-y-5 md:col-span-2">
                     <div class="space-y-4">
                         <div class="flex justify-between items-start gap-2">
                             <span class="px-2.5 py-1 bg-white/10 border border-white/15 text-slate-200 text-xs font-mono font-semibold rounded-md">Mobile &amp; App Security</span>
@@ -638,6 +704,7 @@
                 </article>
             </div>
         </section>
+
 
         <!-- Technical Ecosystem & Tooling Section (4 Pillars) -->
         <section id="skills" class="space-y-8 reveal">
@@ -689,7 +756,7 @@
                     </div>
                 </div>
 
-                <!-- 02. Artificial Intelligence & Machine Learning (RAG added, XGBoost removed) -->
+       <!-- 02. Artificial Intelligence & Machine Learning -->
                 <div class="glass-card hover-bleu rounded-2xl p-6 sm:p-7 space-y-5 flex flex-col justify-between">
                     <div class="space-y-4">
                         <div class="flex items-center space-x-3">
@@ -710,6 +777,8 @@
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>Graph Neural Networks (GNN)</span></li>
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>Explainable AI (XAI)</span></li>
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>RAG (Retrieval-Augmented Generation)</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>Multi-Agent Systems &amp; Orchestration</span></li>
+                            <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>Human-in-the-Loop (HITL) &amp; Zero-Trust AI</span></li>
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>AI-Powered Security Automation</span></li>
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>LLM Security &amp; Prompt Injection Defense</span></li>
                             <li class="flex items-center space-x-2"><span class="text-bleu">▸</span><span>AI Agents &amp; Intelligent Assistants</span></li>
@@ -721,11 +790,15 @@
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Python</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">PyTorch</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Scikit-learn</span>
+                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">LangGraph</span>
+                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">MCP</span>
+                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">ChromaDB</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">RAG</span>
+                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Ollama</span>
+                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Pydantic</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Pandas</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">SHAP</span>
                             <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">NetworkX</span>
-                            <span class="bg-bleu/10 px-2 py-0.5 rounded border border-bleu/25">Ollama</span>
                         </div>
                     </div>
                 </div>
@@ -851,6 +924,13 @@
                             </div>
                         </div>
                         <div class="p-4 bg-noir/70 rounded-xl border border-white/10 flex items-center space-x-4 hover:border-rouge/50 transition-colors">
+                            <div class="w-12 h-12 bg-rouge/15 border border-rouge/30 rounded-lg flex items-center justify-center font-bold text-rouge text-[11px] shrink-0">THM</div>
+                            <div>
+                                <p class="text-white font-semibold text-sm sm:text-base">TryHackMe: AI Security Learning Path (Certificate of Completion)</p>
+                                <p class="text-slate-400 text-xs">LLM Security, Adversarial Attacks, Prompt Injection &amp; AI Defense</p>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-noir/70 rounded-xl border border-white/10 flex items-center space-x-4 hover:border-rouge/50 transition-colors">
                             <div class="w-12 h-12 bg-rouge/15 border border-rouge/30 rounded-lg flex items-center justify-center font-bold text-rouge text-[10px] shrink-0">NVIDIA</div>
                             <div>
                                 <p class="text-white font-semibold text-sm sm:text-base">Fundamentals of Accelerated Data Science</p>
@@ -930,7 +1010,7 @@
                 Open to opportunities in Cybersecurity, Network Engineering, AI Security, Machine Learning, Deep Learning, LLM Security, and DevSecOps. My inbox is always open.
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-3.5 pt-2 font-mono text-sm">
-                <a href="mailto:mouhib.trabelsi@telecom-sudparis.eu" class="btn-bleu px-7 py-3.5 text-white font-bold rounded-xl transition-all flex items-center justify-center space-x-2">
+                <a href="mailto:mohamed-mouhib.trabelsi@telecom-sudparis.eu" class="btn-bleu px-7 py-3.5 text-white font-bold rounded-xl transition-all flex items-center justify-center space-x-2">
                     <i data-lucide="send" class="w-4 h-4"></i>
                     <span>Send Email</span>
                 </a>
@@ -990,7 +1070,7 @@
             experience: "Tunisie Telecom — Network & Core Infrastructure Intern (Unité Core, Énergie & Sécurité / RTC & NGN)",
             projects: "1. Adaptive AI-Powered Cyber Defense System | 2. AI Network Digital Twin | 3. Wi-Fi Threat Detection Platform | 4. DevSecOps CI/CD Factory | 5. Automated SOAR Platform | 6. RAG Prompt Injection Sandbox | 7. GoCode (Web) | 8. GoCodeMobile",
             skills: "01. Cybersecurity & Offensive Security | 02. AI & Machine Learning (RAG, GNN, Deep Learning) | 03. Networking & Infrastructure | 04. DevOps, Cloud & Software Engineering",
-            certifications: "Cisco CCNA (1, 2, 3) | NVIDIA Accelerated Data Science (2x) | MATLAB Certifications (7x)",
+            certifications: "Cisco CCNA (1, 2, 3) | TryHackMe: AI Security Learning Path | NVIDIA Accelerated Data Science (2x) | MATLAB Certifications (7x)",
             awards: "🏆 Best Project Communication Award (PACT) | 🥈 2nd Place — Challenge d'Entreprendre",
             contact: "Email: mouhib.trabelsi@telecom-sudparis.eu | GitHub: github.com/Trabelsi-Mouhib | LinkedIn: linkedin.com/in/mouhib-trabelsi-54699935a"
         };
